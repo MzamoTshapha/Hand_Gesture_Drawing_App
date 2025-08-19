@@ -1,5 +1,8 @@
 # Hand Gesture Drawing App
 
+![Hand_Drawing_Example](https://github.com/user-attachments/assets/0e94fd45-2769-4dfd-965c-acbef40fce4c)
+
+
 This project is a Hand Gesture Drawing App using OpenCV, Mediapipe, and Numpy. It allows you to draw on the screen using hand gestures detected via your webcam.
 
 ## Features
